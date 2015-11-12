@@ -1,7 +1,7 @@
-# This is the top level of the notes.
+This wiki holds personal bible study notes.
 
-[here][test] is a link to study notes:
+### November 2015
 
-Welcome to the study-notes wiki!
+[Here][nov2015] are notes on a study on ANASTROPHE in the NT, and the attributes that define what Christian conduct should look like
 
-[test]: ../blob/master/nov-2015-way-of-life.md#november-2015---way-of-life
+[nov2015]: ../blob/master/nov-2015-way-of-life.md#november-2015---way-of-life
